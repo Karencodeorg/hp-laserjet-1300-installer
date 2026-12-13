@@ -17,6 +17,10 @@
     <Product>HP LaserJet 1300 Modern Driver Installer</Product>
     <Description>Modern Windows 10 &amp; 11 Driver Installer for HP LaserJet 1300 by Karen Code</Description>
     <Copyright>Copyright © 2026 Karen Code (karen-code.ir)</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://karen-code.ir</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Karencodeorg/hp-laserjet-1300-installer</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
   </PropertyGroup>
 
   <ItemGroup>

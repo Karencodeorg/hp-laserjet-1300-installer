@@ -20,6 +20,8 @@ ms_dot4/
 extracted/
 *.cab
 
-# Old releases / scratch
+# Release outputs / old scratch (binaries belong in GitHub Releases)
+Release/
+publish/
 Release_v*/
 HP-LaserJet-1300-Win-64.exe
