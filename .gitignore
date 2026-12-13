@@ -1,0 +1,25 @@
+# Build
+**/bin/
+**/obj/
+**/out/
+*.user
+*.suo
+*.cache
+.vs/
+.idea/
+
+# Local / temp
+*.log
+*.tmp
+*.pdb
+Thumbs.db
+Desktop.ini
+
+# Driver source dumps (payload already embedded in installer)
+ms_dot4/
+extracted/
+*.cab
+
+# Old releases / scratch
+Release_v*/
+HP-LaserJet-1300-Win-64.exe

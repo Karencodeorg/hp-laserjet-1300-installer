@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>KarenCode.LaserJet1300.Installer</AssemblyName>
+    <RootNamespace>KarenCodeInstaller</RootNamespace>
+    <Version>11.0.0</Version>
+    <FileVersion>11.0.0.0</FileVersion>
+    <AssemblyVersion>11.0.0.0</AssemblyVersion>
+    <InformationalVersion>11.0.0</InformationalVersion>
+    <Company>Karen Code (کارن کد)</Company>
+    <Product>HP LaserJet 1300 Modern Driver Installer</Product>
+    <Description>Modern Windows 10 &amp; 11 Driver Installer for HP LaserJet 1300 by Karen Code</Description>
+    <Copyright>Copyright © 2026 Karen Code (karen-code.ir)</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\karen-logo.png" />
+    <EmbeddedResource Include="driver_payload.zip" />
+  </ItemGroup>
+
+</Project>
